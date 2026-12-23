@@ -1,2 +1,2 @@
 file,creator_or_source,review_date,rights,sha256,provenance
-endpoints.csv,NCI SEER Cancer Stat Facts,2026-12-22,Public aggregate facts. Credit NCI SEER.,b07918e893eb3f4da5c0911b9529d1988d789df3571d1e0beae434520fce81d1,Transcription of four stage estimates. See research/starting-point.md.
+endpoints.csv,NCI SEER Cancer Stat Facts,2026-12-22,Public aggregate facts. Credit NCI SEER.,b07918e893eb3f4da5c0911b9529d1988d789df3571d1e0beae434520fce81d1,Transcription of four stage estimates. See research/pancreatic-survival.md.
