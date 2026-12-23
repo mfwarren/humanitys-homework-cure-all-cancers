@@ -1,0 +1,7 @@
+Localized | 5-year relative survival | 43.6%
+Regional | 5-year relative survival | 17.0%
+Distant | 5-year relative survival | 3.4%
+Unknown | 5-year relative survival | 12.5%
+Stage groups: 4
+Registry series: 1
+Permanent cure established by this table: no

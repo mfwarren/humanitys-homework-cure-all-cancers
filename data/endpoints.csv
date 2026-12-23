@@ -1,0 +1,5 @@
+site,stage,measure,years,registry,percent
+Pancreas,Localized,5-year relative survival,2016-2022,SEER 21 excluding Illinois,43.6
+Pancreas,Regional,5-year relative survival,2016-2022,SEER 21 excluding Illinois,17.0
+Pancreas,Distant,5-year relative survival,2016-2022,SEER 21 excluding Illinois,3.4
+Pancreas,Unknown,5-year relative survival,2016-2022,SEER 21 excluding Illinois,12.5
